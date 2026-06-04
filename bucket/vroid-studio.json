@@ -21,7 +21,11 @@
         ]
     ],
     "persist": "uWintab.log",
-    "checkver": "https://download.vroid.com/dist/(?<distId>[\\w]+)/VRoidStudio-v(?<version>[\\d.]+)-win\\.exe",
+    "checkver": {
+        "url": "https://vroid.com/en/studio",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+        "regex": "https://download\\.vroid\\.com/dist/(?<distId>[\\w]+)/VRoidStudio-v(?<version>[\\d.]+)-win\\.exe"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
